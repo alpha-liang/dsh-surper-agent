@@ -1,3 +1,3 @@
 # dsh-surper-agent
 
-Sandbox repository for the local dsh-superagent deployment.
+Sandbox test repository for the local dsh-superagent deployment.
